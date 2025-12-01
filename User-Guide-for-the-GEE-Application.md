@@ -1,5 +1,3 @@
-Welcome to the user guide for the GEE application
-
 ![alt](https://github.com/GERSL/VZA-COLD/blob/main/figure/gee_app.png)
 
 # Global Artificial Light at Night (ALAN) Change Monitoring App (2014–2022)
