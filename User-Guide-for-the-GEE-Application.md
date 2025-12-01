@@ -30,8 +30,3 @@ You can choose the background from either high-resolution satellite imagery (def
 
 ### 4. Location Search
 You can type in geographic latitude/longitude or an address to fly to a specific location.
-
-### 5. Change Intensity Scale
-A color bar summarizing intensity:
-* –20 (blue) = strong dimming
-* +20 (red) = strong brightening
