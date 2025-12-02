@@ -10,7 +10,7 @@ The app displays:
 
 * A global interactive map showing ALAN change.
 * Controls for selecting the time window and change type.
-* A swipe tool (in the middle of the map window) that enables side-by-side comparison of abrupt vs. gradual change maps.
+* A swipe tool (in the middle of the map window) that enables side-by-side comparison of abrupt (left) vs. gradual (right) change maps.
 
 The map shows the ALAN change intensity in nW·cm⁻²·sr⁻¹·km⁻²:
 * Increased (red)
