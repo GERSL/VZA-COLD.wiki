@@ -12,7 +12,7 @@ The app displays:
 * Controls for selecting the time window and change type.
 * A swipe tool (in the middle of the map window) that enables side-by-side comparison of abrupt (left) vs. gradual (right) change maps.
 
-The map shows the ALAN change intensity in nW·cm⁻²·sr⁻¹·km⁻²:
+The map shows the ALAN change intensity in nW·cm⁻²·sr⁻¹:
 * Increased (red)
 * Decreased (blue)
 * Remained stable (near neutral colors or white)
