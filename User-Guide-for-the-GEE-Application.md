@@ -2,7 +2,7 @@
 
 # Global Artificial Light at Night (ALAN) Change Monitoring App (2014–2022)
 
-This [Google Earth Engine (GEE) App](https://ee-downloading.projects.earthengine.app/view/alan-change) provides a global visualization of changes in artificial nighttime light from 2014 to 2022, covering terrestrial areas between 70° N and 60° S, derived from daily VIIRS Day/Night Band observations. The tool allows users to explore both abrupt and gradual changes in nighttime brightness at the pixel scale.
+This [Google Earth Engine (GEE) App](https://ee-downloading.projects.earthengine.app/view/alan-change) provides a global visualization of changes in artificial nighttime light from 2014 to 2022, covering terrestrial areas between 70° N and 60° S. The results were derived from NASA's daily Black Marble atmospheric- and lunar-BRDF-corrected Day/Night Band (DNB) observations. The tool allows users to explore both abrupt and gradual changes in nighttime brightness at the pixel scale.
 
 ## Overview
 
